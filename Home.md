@@ -28,6 +28,7 @@ III.Install BOLOS Ledger app on device using Linux VM.
  In terminal
 
  - Put command: cd /home/osboxes/bolos-devenv/
+ - Put command: cd nanos-secure-sdk/ && git pull && cd ..
  - Put command: git clone https://github.com/nemfoundation/nem-ledger-app.git && cd nem-ledger-app 
  - Put command: git checkout symbol
  - Put command: ./load.sh
@@ -44,7 +45,7 @@ V.  Get symbol-desktop-wallet
 
  - Put command: npm install && npm run dev
 
- - Open Google Chrome and visit http://localhost:8080/#/
+ - Open Google Chrome (please ensure that your chrome is in the newest version) and visit http://localhost:8080/#/
 
 VI. Open NEM app on Ledger device
 
