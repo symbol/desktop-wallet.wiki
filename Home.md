@@ -1,4 +1,4 @@
-# Environment setup for dev-ledger2 branch 
+# Environment setup for  dev-ledger-with-version-0.10.1 branch 
 
 I.Install [drive](https://drive.google.com/drive/folders/1Q4iWTEh2SXH2Qqm76OBNe8rW9yr7_Ncn) for Ledger for your OS (Windows/Linux).
 
@@ -41,7 +41,7 @@ V.  Get symbol-desktop-wallet
 
  - Put command: git clone https://github.com/nemfoundation/symbol-desktop-wallet.git && cd symbol-desktop-wallet
 
- - Put command: git checkout dev-ledger2
+ - Put command: git checkout  dev-ledger-with-version-0.10.1
 
  - Put command: npm install && npm run dev
 
